@@ -13,3 +13,4 @@ public class HelpdeskApplication {
     }
 }
 // dev scan trigger 2026-12-02 MSG-636 evidence
+// dev scan trigger 2026-12-02 multiModel flag check
